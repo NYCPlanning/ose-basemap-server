@@ -1,4 +1,4 @@
-FROM nginx:1.30.3-alpine-perl
+FROM nginx:1.31.10-alpine-perl
 
 RUN apk update
 RUN apk add openssl
